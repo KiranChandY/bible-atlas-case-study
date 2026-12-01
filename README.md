@@ -1,3 +1,5 @@
+<img src="images/logo.png" width="88" alt="Bible Atlas logo">
+
 # Bible Atlas · Case Study
 
 **The Bible on a 3D globe.** Every story sits where it happened. Tap one to read the verses, see the place then and now, check what archaeology actually says, and hear how different traditions read it.
@@ -7,6 +9,10 @@
 <a href="https://bible-atlas-murex.vercel.app"><img src="images/hero.png" alt="Bible Atlas: Bible stories shown as photo bubbles on a 3D globe" width="100%"></a>
 
 ---
+
+## At a glance
+
+![Bible Atlas by the numbers: 1,335 places, 98 stories, 65 finds, 14 journeys, 8 languages](images/by-the-numbers.png)
 
 ## Why I built it
 
@@ -26,6 +32,8 @@ I wanted one place where you can **read, see and question** a passage together. 
 | **Ask** | An AI study companion grounded in the open verse, or "Ask the Bible" for everyday questions |
 | **Read aloud** | Natural neural voices that run **on the reader's device**, not on a server |
 | **8 languages** | English, Hindi, Tamil, Telugu, Malayalam, Spanish, Portuguese and French: menus, Bible, voice and Ask all follow the language |
+
+![Bible Atlas in eight languages: English, Hindi, Tamil, Telugu, Malayalam, Spanish, Portuguese and French](images/languages.png)
 
 ## Design decisions
 
@@ -48,6 +56,12 @@ Hindi, Tamil, Telugu and Malayalam are first-class, not afterthoughts: proper In
 
 **6. It works without the backend.**
 If Supabase isn't configured or can't be reached, the app falls back to static JSON shipped in `public/`. A reader on a bad connection still gets the map and the stories.
+
+## Brand
+
+The mark is a globe with an orbit around a star: the whole world, and the story at its center. The palette comes straight from the app's design tokens, with Electric Blue as the one accent on a dark interface. Type is Geist, with Noto fonts for the Indian scripts.
+
+![Bible Atlas brand: logo, colour tokens and Geist type](images/brand.png)
 
 ## Engineering highlights
 

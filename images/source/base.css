@@ -1,0 +1,14 @@
+@font-face{font-family:G;src:url(geist-latin-500-normal.woff);font-weight:500}
+@font-face{font-family:G;src:url(geist-latin-600-normal.woff);font-weight:600}
+@font-face{font-family:G;src:url(geist-latin-700-normal.woff);font-weight:700}
+@font-face{font-family:Dev;src:url(noto-serif-devanagari-devanagari-600-normal.woff)}
+@font-face{font-family:Tam;src:url(noto-serif-tamil-tamil-600-normal.woff)}
+@font-face{font-family:Tel;src:url(noto-serif-telugu-telugu-600-normal.woff)}
+@font-face{font-family:Mal;src:url(noto-sans-malayalam-malayalam-600-normal.woff)}
+*{margin:0;box-sizing:border-box}
+body{width:1600px;height:900px;font-family:G,sans-serif;color:#fff;background:#0297DE;padding:80px 110px;position:relative;overflow:hidden}
+body:after{content:"";position:absolute;right:-260px;bottom:-320px;width:900px;height:900px;border:46px solid rgba(255,255,255,.08);border-radius:50%;transform:rotate(-30deg) scaleX(.82)}
+.eyebrow{font-size:24px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;opacity:.75}
+h1{font-size:76px;font-weight:700;letter-spacing:-.02em;margin:18px 0 0;line-height:1.05}
+.brand{position:absolute;left:110px;bottom:70px;display:flex;align-items:center;gap:16px;font-size:26px;font-weight:600}
+.brand img{width:48px;height:48px;border-radius:12px;box-shadow:0 0 0 2px rgba(255,255,255,.35)}
