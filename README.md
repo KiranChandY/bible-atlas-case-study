@@ -6,7 +6,9 @@
 
 **[Open the live app →](https://bible-atlas-murex.vercel.app)**  ·  Next.js 15 · React 19 · MapLibre GL · Supabase · Claude API · ONNX Runtime Web · WebRTC
 
-<a href="https://bible-atlas-murex.vercel.app"><img src="images/hero.png" alt="Bible Atlas: Bible stories shown as photo bubbles on a 3D globe" width="100%"></a>
+<a href="videos/hero.mp4"><img src="images/hero.gif" alt="From the globe to Noah’s ark, the Red Sea, Jonah’s fish and a chapel where people gather to pray" width="100%"></a>
+
+<sub>Tap any animation on this page to open the full video.</sub>
 
 ---
 
@@ -40,15 +42,23 @@ The first version did that, but you used it alone. Prayer and Bible study are th
 
 ![Bible Atlas in eight languages: English, Hindi, Tamil, Telugu, Malayalam, Spanish, Portuguese and French](images/languages.png)
 
-## Praying and studying together
+## Reading where it happened
 
-![The prayer garden: people walk along the paths, talk, read and pray as pixel characters](images/rooms-garden.gif)
+<a href="videos/scenes.mp4"><img src="images/scenes.gif" alt="Creation, Noah’s ark, the flood, the Red Sea and Jonah’s fish, drawn by the app verse by verse" width="100%"></a>
+
+Every book of the Bible has scenes. Where a place is known, the story plays on the map. Where it isn't, the app draws an illustrated world instead of dropping a guessed pin. God is never drawn, and everything on screen comes from the verse.
+
+<a href="videos/journey.mp4"><img src="images/journey.gif" alt="Abraham’s journey from Ur to Mount Moriah, stop by stop" width="100%"></a>
+
+Journeys move stop by stop, and each stop says when its location is debated or approximate.
+
+## Praying and studying together
 
 A room is a place, not a chat window. You create one, choose what it's for (prayer, Bible study or quiet time) and share an eight-character code. Everyone who joins appears as their character and can walk around, sit down and take part.
 
 ### Pray together
 
-![The stone chapel: one person leads prayer at the front while others pray, worship and sit in the pews](images/rooms-prayer.png)
+<a href="videos/prayer.mp4"><img src="images/prayer.gif" alt="The stone chapel: Maya shares a request, and the room prays for her mom" width="100%"></a>
 
 - **A prayer wall you walk up to.** It opens the room's prayer list. Share a request with your name or without it.
 - **"I prayed."** One tap tells someone they were prayed for, and the count shows how many people did.
@@ -56,7 +66,7 @@ A room is a place, not a chat window. You create one, choose what it's for (pray
 
 ### Study the Bible together
 
-![The house church: a small group sits around an open Bible while one person leads](images/rooms-study.png)
+<a href="videos/study.mp4"><img src="images/study.gif" alt="The house church: a small group reads Acts 16 together while the host leads" width="100%"></a>
 
 - **One person leads, everyone follows.** The host moves through the passage verse by verse, and it changes on every screen.
 - **The map is still there.** Tap *Follow on the map* and the globe moves with the host's passage, so the group sees where it happened.
@@ -64,13 +74,15 @@ A room is a place, not a chat window. You create one, choose what it's for (pray
 
 ### Talk
 
+<a href="videos/garden.mp4"><img src="images/garden.gif" alt="The prayer garden: Maya walks up to Grace and they talk" width="100%"></a>
+
 - **Room voice** for up to eight people, audio only. Join with your mic or just listen, and raise a hand to speak.
 - **Nearby talk.** Walk up to someone and ask to talk. If they say yes, only the people in that talk hear it. Walk away and it ends.
 - **Text chat** shows as a speech bubble over your character as well as in the chat.
 
 ### Characters
 
-![The twelve characters, and the six things they can do: walk, wave, pray, worship, read and clap](images/characters.png)
+<a href="videos/characters.mp4"><img src="images/characters.gif" alt="The twelve characters walk in, then wave, pray, worship, read and clap" width="100%"></a>
 
 Your character is how people recognize you in rooms, in chat and in reminders. The gestures are the ones people use in prayer and worship, so you can take part without typing or speaking.
 
@@ -78,7 +90,7 @@ Your character is how people recognize you in rooms, in chat and in reminders. T
 
 *Your people* is a short list of family and friends who agreed to be there. You can remind each person once a day, to read or to pray, using set wording only. If you turn it on, they see a check mark on days you read, and never what you read. A scheduled room sends a notification about 10 minutes before it starts.
 
-<sub>These scenes are drawn by the app's own room and character engine, with example people and messages.</sub>
+<sub>The films are drawn with the app's own scenes, rooms and characters, using example people and messages. The globe and journey films are illustrations made from the app's map data.</sub>
 
 ## Design decisions
 
@@ -113,6 +125,22 @@ Rooms are invite-only, there's no people search and there are no private text me
 
 **10. Reminders that can't turn into pressure.**
 One reminder per person per day, only "read" or "pray", and no free text. Muting someone is silent. Sharing that you read today is off until you turn it on.
+
+## Structure
+
+![Information architecture: Home, Explore, Bible, AI and Profile, with rooms opening from Home, an invite or a notification](images/ia.png)
+
+![The flow for starting a room, joining it, praying and studying together](images/flow.png)
+
+## Iterations
+
+Each version below was rendered from the project's own history.
+
+![Characters, from simple blocks on December 13 to the twelve drawn characters on December 18](images/evo-characters.png)
+
+![The chapel, garden and house church: first version, redesign and now](images/evo-rooms.png)
+
+![Home, first launch, Ask the Bible and Finds](images/screens.png)
 
 ## How rooms took shape
 
